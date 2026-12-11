@@ -6,6 +6,8 @@ from fastapi_utils.tasks import repeat_every
 import requests
 from asyncpg.exceptions import UniqueViolationError
 
+import utils.transport
+import utils.session
 tags_metadata = [
     {"name": "Search", "description": ""},
 ]
